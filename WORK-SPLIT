@@ -1,0 +1,58 @@
+Project: Real-Time Audio Equalizer & Preset Designer (1-Day Plan) - written by AI
+
+Team Split (2 people)
+
+Person 1 – Audio / Backend
+
+Use Android built-in Equalizer 
+Attach Equalizer to the audio session
+Enable it and get band levels
+Create functions to change band gain in real time
+
+Person 2 – UI / Frontend + Presets
+
+Build simple layout:
+3–5 sliders (one per band)
+Play/Pause button
+Preset buttons (Rock, Jazz, Custom)
+Display current slider values
+Handle user input from sliders/buttons
+
+Workflow (same day)
+
+Hour 1–2
+
+Person 1: audio plays + Equalizer initialized
+Person 2: UI with sliders and buttons done
+
+Hour 3–4
+
+Connect sliders → equalizer band levels
+Make sure moving sliders changes sound live
+
+Hour 5–6
+
+Add presets (hardcode a few like Rock/Jazz)
+Button click sets slider values + updates audio
+
+Hour 7+
+
+Fix bugs
+Clean up UI a bit
+Test on actual device (IMPORTANT)
+
+Keep It Simple
+
+Do NOT build custom DSP
+Do NOT overcomplicate UI
+3-band EQ is totally fine
+Hardcoded presets are fine (no database needed)
+
+Goal
+Working app where:
+
+Audio plays
+Sliders change sound in real time
+Preset buttons instantly change settings
+
+If that works, you’re done
